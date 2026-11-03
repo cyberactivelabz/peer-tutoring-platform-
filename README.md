@@ -57,3 +57,6 @@ and persistence will be added in later iterations.
 - Name — role
 - Oguntona Samuel (Version control engineer)
 
+- Name — role
+- Sarah Michael (Frontend dev/Project Coordinator)
+
