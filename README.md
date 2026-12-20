@@ -46,17 +46,11 @@ and persistence will be added in later iterations.
 ## Team
 
 - Name — role
+  
+- Segun Michael Olajide - Group Lead/Frontend Lead (Fullstack Dev.)
 - Olubiyi Elijah (Fullstack Dev)
-
-- Name - role
 - Hammed Abdulhamid - Frontend dev
-
-- Name - role
 - Oyediran Usman Oyetolani - Backend dev
-
-- Name — role
 - Oguntona Samuel (Version control engineer)
-
-- Name — role
 - Sarah Michael (Frontend dev/Project Coordinator)
 
